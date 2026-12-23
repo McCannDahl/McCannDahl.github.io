@@ -2,7 +2,7 @@
 
 A simple HTML/JavaScript treasure hunt game for young kids (ages ~4–6).
 
-Each of the 10 clues shows a picture of where to look next, asks the
+Each of the 20 clues shows a picture of where to look next, asks the
 child to enter a password (written on a sticky note hidden at that
 spot), and to answer two single-digit addition/subtraction problems.
 Get all three right and the next clue appears.
@@ -28,15 +28,25 @@ Add or remove clues freely — the game uses `CLUES.length` for progress.
 ## Default passwords
 
 For convenience the clues come pre-loaded with these passwords so you
-can print sticky notes right away:
+can print sticky notes right away. Each word matches the photo:
 
-1. CAT
-2. DOG
-3. SUN
-4. MOON
-5. STAR
-6. FISH
-7. BIRD
-8. TREE
-9. BOOK
-10. CAKE
+1. HORSE (dollhouse horse castle)
+2. BLOKS (Mega Bloks bag)
+3. TREE (mini Christmas trees)
+4. TOILET (bathroom basket with toilet paper)
+5. BUNNY (laundry basket with stuffed bunny)
+6. SNACKS (fruit snacks box in pantry)
+7. BUCKET (orange bucket with glove)
+8. PAPER (paper towels under the sink)
+9. POTS (pots and pans cabinet)
+10. PLANTS (succulents on windowsill)
+11. CASTLE (toy castle on shelf)
+12. STROLLER (toy stroller in garage)
+13. UNICORN (unicorn art)
+14. DOLL (dollhouse bathroom)
+15. TOYS (toy bin)
+16. LION (Lion King II book)
+17. FISH (fish pillow in crib)
+18. PENS (wall organizer with pens)
+19. FOOSBALL (foosball table)
+20. BABY (baby bassinet)

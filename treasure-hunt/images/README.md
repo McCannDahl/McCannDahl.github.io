@@ -6,6 +6,8 @@ Drop your clue pictures here as:
 - `clue2.jpg`
 - ...
 - `clue10.jpg`
+- ...
+- `clue20.jpg`
 - `treasure.jpg` — shown on the "You Found the Treasure" page
 
 The game references them in `game.js` (see the `CLUES` array). Any

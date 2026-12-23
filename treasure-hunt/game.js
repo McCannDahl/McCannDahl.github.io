@@ -3,83 +3,163 @@
 // `math` holds two single-digit addition/subtraction problems.
 const CLUES = [
   {
-    image: "images/clue1.jpg",
-    password: "Abigail",
+    image: "images/clue1.jpg", // Dollhouse horse castle
+    password: "Horse",
+    math: [
+      { question: "6 + 2 = ?", answer: 8 },
+      { question: "9 - 6 = ?", answer: 3 },
+    ],
+  },
+  {
+    image: "images/clue2.jpg", // Mega Bloks bag
+    password: "Bloks",
     math: [
       { question: "2 + 3 = ?", answer: 5 },
       { question: "4 - 1 = ?", answer: 3 },
     ],
   },
   {
-    image: "images/clue2.jpg",
-    password: "Melody",
+    image: "images/clue3.jpg", // Pink and green mini Christmas trees
+    password: "Tree",
     math: [
-      { question: "1 + 6 = ?", answer: 7 },
-      { question: "8 - 5 = ?", answer: 3 },
+      { question: "5 + 3 = ?", answer: 8 },
+      { question: "8 - 4 = ?", answer: 4 },
     ],
   },
   {
-    image: "images/clue3.jpg",
-    password: "Bill",
-    math: [
-      { question: "3 + 4 = ?", answer: 7 },
-      { question: "9 - 2 = ?", answer: 7 },
-    ],
-  },
-  {
-    image: "images/clue4.jpg",
-    password: "Jesus",
-    math: [
-      { question: "5 + 2 = ?", answer: 7 },
-      { question: "6 - 4 = ?", answer: 2 },
-    ],
-  },
-  {
-    image: "images/clue5.jpg",
-    password: "Oaks",
+    image: "images/clue4.jpg", // Bathroom basket with toilet paper
+    password: "Toilet",
     math: [
       { question: "4 + 4 = ?", answer: 8 },
       { question: "7 - 3 = ?", answer: 4 },
     ],
   },
   {
-    image: "images/clue6.jpg",
-    password: "Nephi",
-    math: [
-      { question: "2 + 5 = ?", answer: 7 },
-      { question: "5 - 2 = ?", answer: 3 },
-    ],
-  },
-  {
-    image: "images/clue7.jpg",
-    password: "Watermelon",
+    image: "images/clue5.jpg", // Laundry basket with bunny
+    password: "Bunny",
     math: [
       { question: "6 + 3 = ?", answer: 9 },
       { question: "8 - 6 = ?", answer: 2 },
     ],
   },
   {
-    image: "images/clue8.jpg",
-    password: "Abish",
-    math: [
-      { question: "1 + 8 = ?", answer: 9 },
-      { question: "9 - 5 = ?", answer: 4 },
-    ],
-  },
-  {
-    image: "images/clue9.jpg",
-    password: "Unicorn",
+    image: "images/clue6.jpg", // Fruit snacks box in pantry
+    password: "Snacks",
     math: [
       { question: "3 + 3 = ?", answer: 6 },
       { question: "7 - 4 = ?", answer: 3 },
     ],
   },
   {
-    image: "images/clue10.jpg",
-    password: "Trolls",
+    image: "images/clue7.jpg", // Orange bucket with glove
+    password: "Bucket",
+    math: [
+      { question: "1 + 6 = ?", answer: 7 },
+      { question: "8 - 5 = ?", answer: 3 },
+    ],
+  },
+  {
+    image: "images/clue8.jpg", // Paper towels under the sink
+    password: "Paper",
+    math: [
+      { question: "5 + 4 = ?", answer: 9 },
+      { question: "7 - 1 = ?", answer: 6 },
+    ],
+  },
+  {
+    image: "images/clue9.jpg", // Pots and pans cabinet
+    password: "Pots",
     math: [
       { question: "4 + 5 = ?", answer: 9 },
       { question: "6 - 2 = ?", answer: 4 },
+    ],
+  },
+  {
+    image: "images/clue10.jpg", // Succulents on windowsill
+    password: "Plants",
+    math: [
+      { question: "2 + 6 = ?", answer: 8 },
+      { question: "9 - 7 = ?", answer: 2 },
+    ],
+  },
+  {
+    image: "images/clue11.jpg", // Toy castle on shelf
+    password: "Castle",
+    math: [
+      { question: "1 + 8 = ?", answer: 9 },
+      { question: "9 - 5 = ?", answer: 4 },
+    ],
+  },
+  {
+    image: "images/clue12.jpg", // Toy stroller in garage
+    password: "Stroller",
+    math: [
+      { question: "2 + 5 = ?", answer: 7 },
+      { question: "5 - 2 = ?", answer: 3 },
+    ],
+  },
+  {
+    image: "images/clue13.jpg", // Unicorn art
+    password: "Unicorn",
+    math: [
+      { question: "5 + 2 = ?", answer: 7 },
+      { question: "6 - 4 = ?", answer: 2 },
+    ],
+  },
+  {
+    image: "images/clue14.jpg", // Dollhouse bathroom
+    password: "Doll",
+    math: [
+      { question: "2 + 2 = ?", answer: 4 },
+      { question: "5 - 1 = ?", answer: 4 },
+    ],
+  },
+  {
+    image: "images/clue15.jpg", // Toy bin in play kitchen
+    password: "Toys",
+    math: [
+      { question: "4 + 3 = ?", answer: 7 },
+      { question: "8 - 7 = ?", answer: 1 },
+    ],
+  },
+  {
+    image: "images/clue16.jpg", // Lion King II book
+    password: "Lion",
+    math: [
+      { question: "3 + 4 = ?", answer: 7 },
+      { question: "9 - 2 = ?", answer: 7 },
+    ],
+  },
+  {
+    image: "images/clue17.jpg", // Fish pillow in crib
+    password: "Fish",
+    math: [
+      { question: "1 + 7 = ?", answer: 8 },
+      { question: "6 - 5 = ?", answer: 1 },
+    ],
+  },
+  {
+    image: "images/clue18.jpg", // Wall organizer with pens
+    password: "Pens",
+    math: [
+      { question: "1 + 4 = ?", answer: 5 },
+      { question: "7 - 2 = ?", answer: 5 },
+    ],
+  },
+  {
+    image: "images/clue19.jpg", // Foosball table
+    password: "Foosball",
+    math: [
+      { question: "3 + 5 = ?", answer: 8 },
+      { question: "6 - 3 = ?", answer: 3 },
+    ],
+  },
+  {
+    image: "images/clue20.jpg", // Baby bassinet
+    password: "Baby",
+    math: [
+      { question: "3 + 2 = ?", answer: 5 },
+      { question: "9 - 8 = ?", answer: 1 },
     ],
   },
 ];
@@ -99,7 +179,7 @@ const els = {
   restart: document.getElementById("restart-button"),
 };
 
-const STORAGE_KEY = "treasureHuntProgress";
+const STORAGE_KEY = "treasureHuntProgress3";
 
 function loadProgress() {
   try {
